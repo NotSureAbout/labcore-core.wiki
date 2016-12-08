@@ -11,7 +11,7 @@ Welcome to the labcore-core wiki!
  - [ ] PDF preview function (see [Issue no. 5](https://github.com/NotSureAbout/labcore-core/issues/5) )
  - [ ] External Editor functionality
  - [ ] External API and how to access it
- - [ ] Server side search (see [Issue no. 8](https://github.com/NotSureAbout/labcore-core/issues/9 )
+ - [ ] Server side search (see [Issue no. 9](https://github.com/NotSureAbout/labcore-core/issues/9) )
  - [ ] Folders / projects?
  - [ ] Document assignment (see [Issue no. 8](https://github.com/NotSureAbout/labcore-core/issues/8) )
  - [ ] Basic access rules (see [Issue no. 7](https://github.com/NotSureAbout/labcore-core/issues/7) )
