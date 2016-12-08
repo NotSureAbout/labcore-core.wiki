@@ -1,0 +1,20 @@
+Welcome to the labcore-core wiki!
+
+### Roadmap
+
+## Features for version 1.0.0
+
+ - [x] Index uploaded files
+ - [x] Notify via socket.io when files are uploaded
+ - [x] Show files in grid. 
+ - [x] Automated testing
+ - [ ] PDF preview function (see [Issue no. 5](https://github.com/NotSureAbout/labcore-core/issues/5) )
+ - [ ] External Editor functionality
+ - [ ] External API and how to access it
+ - [ ] Server side search
+ - [ ] Folders / projects?
+ - [ ] Document assignment
+ - [ ] Basic access rules
+ - [ ] Easy deployment
+ - [ ] Write documentation for developers (see [Issue no. 1](https://github.com/NotSureAbout/labcore-core/issues/1) )
+ - [ ] Write documentation for users
