@@ -1,5 +1,6 @@
 # Potential features for 1.0.0
-What can we cut away?
+
+What can we cut away for the first release?
 
  - [x] Index uploaded files
  - [x] Notify via socket.io when files are uploaded
