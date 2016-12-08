@@ -2,7 +2,7 @@ Welcome to the labcore-core wiki!
 
 ### Roadmap
 
-## Features for version 1.0.0
+## Potential feature for 1.0.0
 
  - [x] Index uploaded files
  - [x] Notify via socket.io when files are uploaded
@@ -18,3 +18,5 @@ Welcome to the labcore-core wiki!
  - [ ] Easy deployment
  - [ ] Write documentation for developers (see [Issue no. 1](https://github.com/NotSureAbout/labcore-core/issues/1))
  - [ ] Write documentation for users
+
+What can we cut away?
