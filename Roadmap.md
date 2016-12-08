@@ -7,6 +7,7 @@ What can we cut away?
  - [x] Automated testing
  - [ ] PDF preview function (see [Issue no. 5](https://github.com/NotSureAbout/labcore-core/issues/5))
  - [ ] External Editor functionality
+ - [ ] Audit Trail. (see [Issue no. 10](https://github.com/NotSureAbout/labcore-core/issues/10))
  - [ ] External API and how to access it
  - [ ] Server side search (see [Issue no. 9](https://github.com/NotSureAbout/labcore-core/issues/9))
  - [ ] Folders / projects?
