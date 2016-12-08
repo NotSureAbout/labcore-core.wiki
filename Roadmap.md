@@ -14,7 +14,7 @@ Welcome to the labcore-core wiki!
  - [ ] Server side search
  - [ ] Folders / projects?
  - [ ] Document assignment
- - [ ] Basic access rules
+ - [ ] Basic access rules (see [Issue no. 7]https://github.com/NotSureAbout/labcore-core/issues/7 )
  - [ ] Easy deployment
  - [ ] Write documentation for developers (see [Issue no. 1](https://github.com/NotSureAbout/labcore-core/issues/1) )
  - [ ] Write documentation for users
