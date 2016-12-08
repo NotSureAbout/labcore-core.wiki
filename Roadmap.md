@@ -1,4 +1,4 @@
-# Potential feature for 1.0.0
+# Potential features for 1.0.0
 What can we cut away?
 
  - [x] Index uploaded files
