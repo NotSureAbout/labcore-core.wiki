@@ -1,8 +1,4 @@
-Welcome to the labcore-core wiki!
-
-### Roadmap
-
-## Potential feature for 1.0.0
+# Potential feature for 1.0.0
 What can we cut away?
 
  - [x] Index uploaded files
