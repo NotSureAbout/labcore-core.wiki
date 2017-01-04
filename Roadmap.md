@@ -18,3 +18,9 @@ What can we cut away for the first release?
  - [ ] Write documentation for developers (see [Issue no. 1](https://github.com/NotSureAbout/labcore-core/issues/1))
  - [ ] Write documentation for users
 
+Features in 1.5
+
+- Service for identification
+- Data packages (LIMS integration)
+- Improve the external API
+
